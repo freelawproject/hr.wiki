@@ -7,4 +7,4 @@ These things may need to get done when we onboard somebody new:
      - [ ] Contractor agreement?
      - [ ] HR policies here
      - [ ] Copyright assignment/license/thing
- - Add them to Gusto
+ - [ ] Add them to Gusto
