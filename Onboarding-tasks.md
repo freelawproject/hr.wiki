@@ -1,12 +1,20 @@
 These things may need to get done when we onboard somebody new:
 
+Official things:
+ - [ ] Offer letter
+ - [ ] Add them to Gusto
+ - [ ] Add any regulatory stuff they need for their state (posters, etc)
+
+Accounts:
  - [ ] Slack invite
  - [ ] Email account
  - [ ] Add to Github groups
+
+Policies:
  - [ ] Refer them to the various policies
      - [ ] Contractor agreement?
      - [ ] HR policies here
      - [ ] Copyright assignment/license/thing
- - [ ] Add them to Gusto
+
+Other:
  - [ ] Add their name to the staff list in the HR handbook
- - [ ] Add any regulatory stuff they need for their state (posters, etc)
