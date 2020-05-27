@@ -18,3 +18,4 @@ Policies:
 
 Other:
  - [ ] Add their name to the staff list in the HR handbook
+ - [ ] Notify other candidates that position is closed (by email and twitter)
