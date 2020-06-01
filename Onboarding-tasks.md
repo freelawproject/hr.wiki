@@ -4,6 +4,7 @@ Official things:
  - [ ] Offer letter
  - [ ] Add them to Gusto
  - [ ] Add any regulatory stuff they need for their state (posters, etc)
+ - [ ] DHS [employment verification](https://github.com/freelawproject/hr/wiki/I-9-verification-requirements)
 
 Accounts:
  - [ ] Slack invite
