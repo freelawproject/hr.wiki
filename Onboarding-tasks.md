@@ -10,6 +10,7 @@ Accounts:
  - [ ] Slack invite
  - [ ] Email account
  - [ ] Add to Github groups
+ - [ ] AWS
 
 Policies:
  - [ ] Refer them to the various policies
