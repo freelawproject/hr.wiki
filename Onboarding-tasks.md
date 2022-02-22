@@ -11,6 +11,7 @@ Accounts:
  - [ ] Email account
  - [ ] Add to Github groups
  - [ ] AWS
+ - [ ] Sentry account (they'll have to click the verification?)
 
 Policies:
  - [ ] Refer them to the various policies
