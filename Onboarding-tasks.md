@@ -12,6 +12,7 @@ Accounts:
  - [ ] Add to Github groups
  - [ ] AWS
  - [ ] Sentry account (they'll have to click the verification?)
+ - [ ] Twitter access via TweetDeck
 
 Policies:
  - [ ] Refer them to the various policies
