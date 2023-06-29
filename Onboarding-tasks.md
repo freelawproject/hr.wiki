@@ -22,6 +22,7 @@ Policies:
      - [ ] Contractor agreement?
      - [ ] HR policies here
      - [ ] Copyright assignment/license/thing
+ - [ ] Get set up to pay taxes in their state
 
 Other:
  - [ ] Remove the hiring post from https://free.law/hiring/ or elsewhere
