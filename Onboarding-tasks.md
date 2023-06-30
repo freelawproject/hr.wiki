@@ -28,3 +28,4 @@ Other:
  - [ ] Remove the hiring post from https://free.law/hiring/ or elsewhere
  - [ ] Add their name to the staff list in the HR handbook and/or the About page of free.law
  - [ ] Notify other candidates that position is closed (by email and twitter)
+ - [ ] Send them stickers!
