@@ -14,7 +14,6 @@ Accounts:
     - Access type: Password
     - Send credentials via Signal or Whatsapp
  - [ ] [Sentry](https://sentry.io/settings/freelawproject/members/) account (they'll have to click the verification?)
- - [ ] Twitter access via TweetDeck
  - [ ] App Store Connect
 
 Policies:
