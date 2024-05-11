@@ -22,5 +22,5 @@
 6. App Store
 
 7. Update:
-    - The staff page in the HR handbook
-    - The staff list on free.law
+    - The staff page in the HR handbook: https://github.com/freelawproject/hr/blob/main/handbook/handbook.md
+    - The staff list on free.law: https://free.law/team/
