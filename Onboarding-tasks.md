@@ -9,6 +9,8 @@ Official things:
 Accounts:
  - [ ] Email account
  - [ ] Slack invite
+   - flp-internal
+   - watercooler
  - [ ] Add to [Github groups](https://github.com/orgs/freelawproject/people/)
  - [ ] [AWS](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-1#/users)
     - Access type: Password
@@ -26,7 +28,10 @@ Policies:
  - [ ] Get set up to pay taxes in their state
 
 Other:
+ - [ ] Dev meeting invite; first day invite
+ - [ ] Automate salary payments
  - [ ] Remove the hiring post from https://free.law/hiring/ or elsewhere
- - [ ] Add their name to the staff list in the HR handbook and/or the About page of free.law
+ - [ ] Add their name to the staff list in the HR handbook and/or https://free.law/team
  - [ ] Notify other candidates that position is closed (by email and twitter)
  - [ ] Send them swag credits!
+ - [ ] Direct them to our [first day checklist](https://docs.google.com/document/d/1QNduQE78YSugidJ363j6v24oUpR1Vf0AZyYsYlT_910/edit?tab=t.0)
