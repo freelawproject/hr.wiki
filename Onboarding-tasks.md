@@ -35,3 +35,4 @@ Other:
  - [ ] Notify other candidates that position is closed (by email and twitter)
  - [ ] Send them swag credits!
  - [ ] Direct them to our [first day checklist](https://docs.google.com/document/d/1QNduQE78YSugidJ363j6v24oUpR1Vf0AZyYsYlT_910/edit?tab=t.0)
+ - [ ] Add them to [the org chart](https://docs.google.com/document/d/1adALGIuUylPdxqdXdL9eaogm6uNe2hL29bbJaJjTgx0/edit?tab=t.0#heading=h.mzerjcisr1qa)
