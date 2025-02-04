@@ -21,6 +21,7 @@ Accounts:
  - [ ] Plausible
  - [ ] Google Search Console
  - [ ] App Store Connect
+ - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
 
 Policies:
  - [ ] Refer them to the various policies
