@@ -4,6 +4,7 @@ Official things:
  - [ ] Offer letter
  - [ ] Add them to Gusto or collect their [W8-BEN](https://www.irs.gov/pub/irs-pdf/fw8ben.pdf)
  - [ ] Add any regulatory stuff they need for their state (posters, etc)
+ - [ ] Send them the confidentiality agreement via the HelloSign template
  - [ ] DHS [employment verification](https://github.com/freelawproject/hr/wiki/I-9-verification-requirements)
 
 Accounts:
