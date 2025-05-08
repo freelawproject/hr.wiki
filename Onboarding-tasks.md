@@ -24,6 +24,8 @@ Accounts:
  - [ ] App Store Connect
  - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
  - [ ] [Updown.io recipients list](https://updown.io/settings/edit)
+ - [ ] Archera
+ - [ ] Balsamiq
 
 Policies:
  - [ ] Refer them to the various policies
