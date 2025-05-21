@@ -1,3 +1,5 @@
+For Offboarding see: https://github.com/freelawproject/hr/wiki/Offboarding-tasks
+
 These things may need to get done when we onboard somebody new:
 
 Official things:
@@ -29,6 +31,7 @@ Accounts:
  - [ ] [Updown.io recipients list](https://updown.io/settings/edit)
  - [ ] Archera
  - [ ] Balsamiq
+ - [ ] Jetbrains
 
 Policies:
  - [ ] Refer them to the various policies
