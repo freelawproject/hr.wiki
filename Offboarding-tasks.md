@@ -19,6 +19,9 @@
 5. Sentry:
     - Remove them if needed: https://sentry.io/settings/freelawproject/members/
 
+1. JetBrains:
+    - Reclaim the license
+
 6. App Store
 
 7. Update:
