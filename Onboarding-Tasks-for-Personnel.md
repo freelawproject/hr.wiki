@@ -18,6 +18,7 @@ Accounts:
    - music
    - sprint-xyz
    - help
+   - legal-foundations
  - [ ] Share the [Gather invite](https://app.gather.town/app/9g4NeVfGBzM8eydq/flp)
  - [ ] Add to [Github groups](https://github.com/orgs/freelawproject/people/)
  - [ ] [AWS](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-1#/users)
