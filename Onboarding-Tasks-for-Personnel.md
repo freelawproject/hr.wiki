@@ -20,6 +20,7 @@ Official things:
  - [ ] Share the [Gather invite](https://app.gather.town/app/9g4NeVfGBzM8eydq/flp)
  - [ ] Add to [Github groups](https://github.com/orgs/freelawproject/people/)
  - [ ] Add to Neon
+ - [ ] Add to Print Your Cause
  - [ ] [AWS](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-1#/users)
     - Access type: Password
     - Send credentials via Signal or Whatsapp
