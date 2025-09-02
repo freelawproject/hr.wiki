@@ -34,6 +34,7 @@ Official things:
  - [ ] Archera
  - [ ] Balsamiq
  - [ ] Jetbrains
+ - [ ] Wise
 
 Policies:
  - [ ] Refer them to the various policies
