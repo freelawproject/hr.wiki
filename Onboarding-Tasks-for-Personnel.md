@@ -33,12 +33,14 @@ For operations:
  - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
  - [ ] Wise
  - [ ] U.S. Bank
+ - [ ] Microsoft license 
 
 For fundraising:
  - [ ] Add to Neon
  - [ ] Add to Print Your Cause
  - [ ] Plausible
- - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
+ - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/)
+ - [ ] Microsoft license  
 
 For developers:
  - [ ] [AWS](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-1#/users)
