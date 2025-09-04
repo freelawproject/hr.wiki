@@ -2,7 +2,7 @@ For Offboarding see: https://github.com/freelawproject/hr/wiki/Offboarding-tasks
 
 These things may need to get done when we onboard somebody new:
 
-Official things:
+Official things for everybody:
  - [ ] Offer letter
  - [ ] Add them to Gusto or collect their [W8-BEN](https://www.irs.gov/pub/irs-pdf/fw8ben.pdf)
  - [ ] Email account
@@ -19,23 +19,37 @@ Official things:
    - legal-foundations
    - mikes-meetings
  - [ ] Share the [Gather invite](https://app.gather.town/app/9g4NeVfGBzM8eydq/flp)
- - [ ] Add to [Github groups](https://github.com/orgs/freelawproject/people/) by using their free.law email address
+ - [ ] Add to [Github groups](https://github.com/orgs/freelawproject/people/) by using their free.law email address (not their personal one or their github username)
+
+For partnerships:
+ - [ ] Add to Neon
+ - [ ] Plausible
+ - [ ] partnership@free.law Google Group
+
+For operations:
  - [ ] Add to Neon
  - [ ] Add to Print Your Cause
+ - [ ] Google Search Console
+ - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
+ - [ ] Wise
+ - [ ] U.S. Bank
+
+For fundraising:
+ - [ ] Add to Neon
+ - [ ] Add to Print Your Cause
+ - [ ] Plausible
+ - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
+
+For developers:
  - [ ] [AWS](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-1#/users)
     - Access type: Password
     - Send credentials via Signal or Whatsapp
  - [ ] [Sentry](https://sentry.io/settings/freelawproject/members/) account (they'll have to click the verification?)
- - [ ] Plausible
- - [ ] Google Search Console
- - [ ] App Store Connect
- - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
+ - [ ] Apple App Store Connect
  - [ ] [Updown.io recipients list](https://updown.io/settings/edit)
  - [ ] Archera
  - [ ] Balsamiq
  - [ ] Jetbrains
- - [ ] Wise
- - [ ] U.S. Bank
 
 Policies:
  - [ ] Refer them to the various policies
