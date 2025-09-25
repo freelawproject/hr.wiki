@@ -18,7 +18,6 @@ Official things for everybody:
    - help
    - legal-foundations
    - mikes-meetings
- - [ ] Share the [Gather invite](https://app.gather.town/app/9g4NeVfGBzM8eydq/flp)
  - [ ] Add to [Github groups](https://github.com/orgs/freelawproject/people/) by using their free.law email address (not their personal one or their github username)
 
 For partnerships:
@@ -33,14 +32,14 @@ For operations:
  - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/) 
  - [ ] Wise
  - [ ] U.S. Bank
- - [ ] Microsoft license 
+ - [ ] Microsoft licenses 
 
 For fundraising:
  - [ ] Add to Neon
  - [ ] Add to Print Your Cause
  - [ ] Plausible
  - [ ] [LinkedIn FLP access](https://www.linkedin.com/company/3738542/admin/settings/manage-admins/)
- - [ ] Microsoft license  
+ - [ ] Microsoft licenses 
 
 For developers:
  - [ ] [AWS](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-1#/users)
@@ -58,6 +57,7 @@ Policies:
      - [ ] Contractor agreement?
      - [ ] HR policies here
      - [ ] Copyright assignment/license/thing
+     - [ ] TakeCommand/HRA explanation and setup
  - [ ] Get set up to pay taxes in their state
 
 Other:
