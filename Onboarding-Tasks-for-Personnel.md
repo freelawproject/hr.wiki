@@ -33,6 +33,7 @@ For operations:
  - [ ] Wise
  - [ ] U.S. Bank
  - [ ] Microsoft licenses 
+ - [ ] Paypal: https://www.paypal.com/businessmanage/users/
 
 For fundraising:
  - [ ] Add to Neon
