@@ -2,7 +2,7 @@ For Offboarding see: https://github.com/freelawproject/hr/wiki/Offboarding-tasks
 
 These things may need to get done when we onboard somebody new:
 
-# Official things for everybody:
+# Official things for everybody
 
 ## Hiring manager:
  - [ ] Offer letter
