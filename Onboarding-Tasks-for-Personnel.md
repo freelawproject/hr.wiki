@@ -56,7 +56,9 @@ These things may need to get done when we onboard somebody new:
  - [ ] U.S. Bank
  - [ ] Microsoft licenses 
  - [ ] Paypal: https://www.paypal.com/businessmanage/users/
- - [ ] State websites 
+ - [ ] State tax and compliance websites/logins
+ - [ ] EFTPS login information
+
 
 # For fundraising:
  - [ ] Add to Neon
