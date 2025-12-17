@@ -31,6 +31,9 @@ These things may need to get done when we onboard somebody new:
  - [ ] Email account
  - [ ] Slack invite
    - flp-internal
+   - dev-internal
+   - infrastructure-internal
+   - justice-initiatives
    - watercooler
    - standup
    - music
