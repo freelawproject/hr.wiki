@@ -1,4 +1,9 @@
 1. Google:
+
+    The process below didn't work recently, so I just suspended the user. That might be enough. The problem I ran into is that to migrate their email, you need their consent, and to get that you need to log in as them. You can reset their password and add your phone number as a login backup, but eventually (after you log in), you have to use the 2FA to migrate the email. 
+
+    So, for now, suspending is enough. It warns that you have to pay for suspended users, but we don't pay anyway, so maybe that's fine.    
+
     - Change their password to one you know and save it.
     - Migrate their email to info@free.law using the tool in Google Admin.
     - Migrate their account information to info@free.law
