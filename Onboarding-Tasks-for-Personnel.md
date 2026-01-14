@@ -32,6 +32,7 @@ These things may need to get done when we onboard somebody new:
  - [ ] Slack invite
    - flp-internal
    - dev-internal
+   - ai-internal
    - infrastructure-internal
    - justice-initiatives
    - watercooler
